@@ -1,8 +1,78 @@
-# Enterprise AI Patterns\n\nProduction-ready architectural patterns, design blueprints, and best practices for building scalable enterprise AI systems.\n\n## Architecture Patterns\n\n### RAG Architecture Patterns\n
-- **Basic RAG**: Simple retrieval + generation pipeline\n- **Hierarchical RAG**: Multi-level document hierarchy\n- **Multi-Vector RAG**: Different embeddings for different modalities\n- **Adaptive RAG**: Dynamic routing based on query complexity\n\n### Agentic AI Patterns\n
-- **Tool-Use Agent**: Agent with access to tools/APIs\n- **Multi-Agent Orchestration**: Coordinated agent workflows\n- **Hierarchical Agents**: Manager-worker agent patterns\n- **Reflection & Self-Critique**: Agents that evaluate own outputs\n\n## Scalability Patterns\n
-- Horizontal scaling with load balancing\n- Vector database sharding strategies\n- Prompt caching and response caching\n- Batch processing for cost optimization\n\n## Governance & Safety\n
-- Input validation and sanitization\n- Output filtering and content moderation\n- Audit logging and compliance tracking\n- Token limits and rate limiting\n\n## Cost Optimization\n
-- Model selection matrix (performance vs cost)\n- Context window optimization\n- Inference batching\n- Multi-tier model strategy\n\n## Deployment Patterns\n
-- Containerization with Docker/Kubernetes\n- Edge deployment for low-latency inference\n- Serverless deployment patterns\n- A/B testing framework\n\n## Monitoring & Observability\n
-- Latency tracking\n- Token usage monitoring\n- Quality metrics (accuracy, relevance)\n- Cost tracking and alerts\n\n## Contributing\n\nShare your enterprise AI patterns and designs!\n\n## License\n\nMIT
+# Enterprise AI Patterns
+
+Production-ready architectural patterns, design blueprints, and best practices for building scalable enterprise AI systems.
+
+---
+
+## Architecture Patterns
+
+### RAG Architecture Patterns
+
+- **Basic RAG**: Simple retrieval + generation pipeline
+- **Hierarchical RAG**: Multi-level document hierarchy
+- **Multi-Vector RAG**: Different embeddings for different modalities
+- **Adaptive RAG**: Dynamic routing based on query complexity
+
+### Agentic AI Patterns
+
+- **Tool-Use Agent**: Agent with access to tools/APIs
+- **Multi-Agent Orchestration**: Coordinated agent workflows
+- **Hierarchical Agents**: Manager–worker agent patterns
+- **Reflection & Self-Critique**: Agents that evaluate their own outputs
+
+---
+
+## Scalability Patterns
+
+- Horizontal scaling with load balancing
+- Vector database sharding strategies
+- Prompt caching and response caching
+- Batch processing for cost optimization
+
+---
+
+## Governance & Safety
+
+- Input validation and sanitization
+- Output filtering and content moderation
+- Audit logging and compliance tracking
+- Token limits and rate limiting
+
+---
+
+## Cost Optimization
+
+- Model selection matrix (performance vs cost)
+- Context window optimization
+- Inference batching
+- Multi-tier model strategy
+
+---
+
+## Deployment Patterns
+
+- Containerization with Docker/Kubernetes
+- Edge deployment for low-latency inference
+- Serverless deployment patterns
+- A/B testing framework
+
+---
+
+## Monitoring & Observability
+
+- Latency tracking
+- Token usage monitoring
+- Quality metrics (accuracy, relevance)
+- Cost tracking and alerts
+
+---
+
+## Contributing
+
+Share your enterprise AI patterns and designs by opening issues or pull requests.
+
+---
+
+## License
+
+MIT
