@@ -1,2 +1,8 @@
-# enterprise-ai-patterns
-Production-ready design patterns, architecture blueprints, and implementation guides for enterprise AI systems. Covers RAG architectures, agentic AI patterns, scalability patterns, governance frameworks, and cost optimization strategies for real-world AI deployments.
+# Enterprise AI Patterns\n\nProduction-ready architectural patterns, design blueprints, and best practices for building scalable enterprise AI systems.\n\n## Architecture Patterns\n\n### RAG Architecture Patterns\n
+- **Basic RAG**: Simple retrieval + generation pipeline\n- **Hierarchical RAG**: Multi-level document hierarchy\n- **Multi-Vector RAG**: Different embeddings for different modalities\n- **Adaptive RAG**: Dynamic routing based on query complexity\n\n### Agentic AI Patterns\n
+- **Tool-Use Agent**: Agent with access to tools/APIs\n- **Multi-Agent Orchestration**: Coordinated agent workflows\n- **Hierarchical Agents**: Manager-worker agent patterns\n- **Reflection & Self-Critique**: Agents that evaluate own outputs\n\n## Scalability Patterns\n
+- Horizontal scaling with load balancing\n- Vector database sharding strategies\n- Prompt caching and response caching\n- Batch processing for cost optimization\n\n## Governance & Safety\n
+- Input validation and sanitization\n- Output filtering and content moderation\n- Audit logging and compliance tracking\n- Token limits and rate limiting\n\n## Cost Optimization\n
+- Model selection matrix (performance vs cost)\n- Context window optimization\n- Inference batching\n- Multi-tier model strategy\n\n## Deployment Patterns\n
+- Containerization with Docker/Kubernetes\n- Edge deployment for low-latency inference\n- Serverless deployment patterns\n- A/B testing framework\n\n## Monitoring & Observability\n
+- Latency tracking\n- Token usage monitoring\n- Quality metrics (accuracy, relevance)\n- Cost tracking and alerts\n\n## Contributing\n\nShare your enterprise AI patterns and designs!\n\n## License\n\nMIT
